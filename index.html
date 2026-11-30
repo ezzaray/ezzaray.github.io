@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Resource Development and Database Geologist, and builder of the Qexplorer geoscience software suite.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ezza Ray Raditya Prasetyo · Geologist &amp; Geoscience Software Developer">
+<meta property="og:description" content="Resource development drilling, exploration databases and the Qexplorer suite: Q Field, QShed, Q Bank and QEDA Geo.">
+<meta property="og:image" content="https://SITE_URL/assets/og-image.jpg">
+<meta property="og:url" content="https://SITE_URL/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23E8A021'/%3E%3Ctext x='32' y='42' font-family='Arial Narrow,Arial' font-weight='700' font-size='28' text-anchor='middle' fill='%2315171A'%3EER%3C/text%3E%3C/svg%3E">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)} body{margin:0} [hidden]{display:none!important}</style>
+<title>Ezza Ray Raditya Prasetyo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800;900&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Layout: one long scroll. Dark graphite hero with an outlined name behind the portrait,
+   then work, toolkit, about, a drill-log career strip, recognition and contact.
+   Dark-first: bare :root holds dark values, light values live in the two light blocks. */
+:root {
+  --bg: #121417;
+  --surface: #1A1D21;
+  --surface-2: #22262B;
+  --line: #2E333A;
+  --fg: #ECEEF0;
+  --muted: #9AA2AC;
+  --gold: #E8A021;
+  --teal: #19B3BB;
+  --green: #2E9B48;
+  --hero-bg: #26262B;
+  --hero-fg: #F2F2F3;
+  --hero-muted: #A8ABB3;
+  --hero-gold: #E8A021;
+  --outline: rgba(242,242,243,.30);
+  --on-accent: #15171A;
+  --display: 'Big Shoulders Display', 'Arial Narrow', Impact, sans-serif;
+  --body: 'IBM Plex Sans', 'Segoe UI', system-ui, sans-serif;
+  --mono: 'IBM Plex Mono', Consolas, 'Courier New', monospace;
+  --radius: 14px;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --bg: #F2F3F5; --surface: #FFFFFF; --surface-2: #E8EAEE; --line: #D3D7DD;
+    --fg: #16181B; --muted: #5B636E; --gold: #8A5A00; --teal: #0A7F86; --green: #1E7A35;
+    --on-accent: #FFFFFF; color-scheme: light;
+  }
+}
+:root[data-theme="light"] {
+  --bg: #F2F3F5; --surface: #FFFFFF; --surface-2: #E8EAEE; --line: #D3D7DD;
+  --fg: #16181B; --muted: #5B636E; --gold: #8A5A00; --teal: #0A7F86; --green: #1E7A35;
+  --on-accent: #FFFFFF; color-scheme: light;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.6; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--hero-bg); }
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+h1, h2, h3 { text-wrap: balance; margin: 0; }
+p { margin: 0; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); }
+.section { padding-block: 96px; }
+.section-head { display: grid; gap: 14px; max-width: 720px; margin-bottom: 44px; }
+.section-head h2 { font-family: var(--display); font-weight: 800; font-size: clamp(40px, 6vw, 68px); line-height: .95; letter-spacing: .005em; text-transform: uppercase; }
+.section-head p { color: var(--muted); max-width: 62ch; }
+.only-light { display: none; }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .only-light { display: block; } :root:not([data-theme="dark"]) .only-dark { display: none; } }
+:root[data-theme="light"] .only-light { display: block; }
+:root[data-theme="light"] .only-dark { display: none; }
+
+/* ---------- nav ---------- */
+.nav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; padding-top: 14px; pointer-events: none; }
+.nav-pill { pointer-events: auto; display: flex; align-items: center; gap: 18px; justify-content: space-between;
+  background: color-mix(in srgb, var(--surface) 82%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--line); border-radius: 999px; padding: 8px 8px 8px 10px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; }
+.brand-mark { width: 32px; height: 32px; border-radius: 50%; background: var(--gold); color: var(--on-accent); display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 15px; letter-spacing: 0; }
+.nav-links { display: flex; gap: 22px; list-style: none; margin: 0; padding: 0; }
+.nav-links a { text-decoration: none; font-family: var(--mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.nav-links a:hover { color: var(--fg); }
+.nav-actions { display: flex; align-items: center; gap: 8px; }
+.icon-btn { width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--line); background: transparent; color: var(--fg); display: grid; place-items: center; cursor: pointer; }
+.icon-btn svg { width: 18px; height: 18px; }
+.btn { display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; padding: 10px 18px; font-family: var(--mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; cursor: pointer; border: 1px solid var(--fg); color: var(--fg); background: transparent; }
+.btn:hover { background: var(--fg); color: var(--bg); }
+.btn-solid { background: var(--gold); border-color: var(--gold); color: var(--on-accent); }
+.btn-solid:hover { background: var(--fg); border-color: var(--fg); color: var(--bg); }
+@media (max-width: 900px) { .nav-links { display: none; } }
+
+/* ---------- hero (always the studio-grey of the portrait) ---------- */
+.hero { margin-top: calc(-1 * env(safe-area-inset-top, 0px) - 66px); padding-top: calc(env(safe-area-inset-top, 0px) + 96px);
+  background: radial-gradient(120% 90% at 50% 20%, #2E2E33 0%, var(--hero-bg) 55%, #1C1C20 100%); color: var(--hero-fg); position: relative; overflow: hidden; }
+.hero-stage { position: relative; display: grid; justify-items: center; }
+.marquee { position: absolute; left: 0; right: 0; top: 24%; display: flex; width: max-content; animation: drift 38s linear infinite; pointer-events: none; }
+.marquee span { font-family: var(--display); font-weight: 900; font-size: clamp(120px, 22vw, 300px); line-height: 1; text-transform: uppercase; white-space: nowrap; color: transparent; -webkit-text-stroke: 1.5px var(--outline); padding-right: .35em; }
+@keyframes drift { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .marquee { animation: none; } html { scroll-behavior: auto; } }
+.portrait { position: relative; z-index: 1; width: min(500px, 84vw); aspect-ratio: 900 / 1000; margin-top: 8px;
+  -webkit-mask-image: linear-gradient(180deg, #000 78%, transparent 100%), linear-gradient(90deg, #000 90%, transparent 100%); -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(180deg, #000 78%, transparent 100%), linear-gradient(90deg, #000 90%, transparent 100%); mask-composite: intersect; }
+.portrait img { width: 100%; height: 100%; object-fit: contain; object-position: bottom; }
+.hero-side { position: absolute; z-index: 2; display: grid; gap: 10px; max-width: 280px; }
+.hero-left { left: 0; bottom: 18%; }
+.hero-right { right: 0; bottom: 18%; text-align: right; justify-items: end; }
+.hero-kicker { font-family: var(--mono); font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--hero-gold); }
+.hero-role { font-family: var(--display); font-size: 30px; font-weight: 700; line-height: 1.02; text-transform: uppercase; }
+.hero-note { color: var(--hero-muted); font-size: 15px; }
+.hero-meta { position: relative; z-index: 2; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; border-top: 1px solid rgba(255,255,255,.12); padding-block: 18px 22px; margin-top: -40px;
+  font-family: var(--mono); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--hero-muted); }
+.hero-meta b { color: var(--hero-fg); font-weight: 500; }
+.hero h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+@media (max-width: 900px) {
+  .hero-side { position: static; max-width: none; text-align: left; justify-items: start; }
+  .hero-stage { gap: 22px; padding-bottom: 32px; }
+  .hero-left { order: 2; } .hero-right { order: 3; }
+  .hero-meta { margin-top: 0; }
+}
+
+/* ---------- work ---------- */
+.suite-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px; padding-block: 18px; border-block: 1px solid var(--line); margin-bottom: 22px; }
+.suite-bar .wordmark { height: 34px; width: auto; }
+.flow { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-family: var(--mono); font-size: 12px; color: var(--muted); }
+.flow span { border: 1px solid var(--line); border-radius: 6px; padding: 5px 10px; color: var(--fg); }
+.facts { display: flex; flex-wrap: wrap; gap: 26px; }
+.facts b { display: block; font-family: var(--display); font-size: 32px; font-weight: 800; line-height: 1; color: var(--gold); font-variant-numeric: tabular-nums; }
+.facts small { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+
+.prod-tabs { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+.prod-tab { display: grid; grid-template-columns: 40px 1fr; align-items: center; gap: 10px; text-align: left; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); cursor: pointer; font: inherit; min-width: 0; }
+.prod-tab img { width: 40px; height: 40px; object-fit: contain; }
+.prod-tab b { display: block; font-size: 15px; font-weight: 600; line-height: 1.2; }
+.prod-tab small { display: block; font-family: var(--mono); font-size: 12px; color: var(--muted); }
+.prod-tab[aria-selected="true"] { border-color: var(--teal); background: color-mix(in srgb, var(--teal) 14%, var(--surface)); }
+.prod-tab:hover { border-color: var(--muted); }
+@media (max-width: 1080px) { .prod-tabs { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 560px) { .prod-tabs { grid-template-columns: repeat(2, 1fr); } }
+
+.prod-panel { margin-top: 14px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: start; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 28px; }
+.guide { display: grid; gap: 20px; align-content: start; min-width: 0; }
+.guide-head { display: grid; grid-template-columns: 72px 1fr; gap: 16px; align-items: center; }
+.guide-head img { width: 72px; height: 72px; object-fit: contain; }
+.sheet-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; }
+.sheet-head h3 { font-family: var(--display); font-size: 44px; font-weight: 800; line-height: .95; text-transform: uppercase; }
+.guide-tag { font-size: 17px; line-height: 1.55; }
+.label { font-family: var(--mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+.used-by { color: var(--muted); }
+.used-by b { color: var(--fg); font-weight: 600; }
+.steps { list-style: none; margin: 0; padding: 0; counter-reset: step; display: grid; gap: 0; }
+.steps li { counter-increment: step; display: grid; grid-template-columns: 34px 1fr; gap: 14px; position: relative; padding-bottom: 16px; font-size: 15px; }
+.steps li::before { content: counter(step); width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-family: var(--mono); font-size: 13px; border: 1px solid var(--teal); color: var(--teal); background: var(--surface); position: relative; z-index: 1; }
+.steps li:not(:last-child)::after { content: ""; position: absolute; left: 16.5px; top: 34px; bottom: 0; width: 1px; background: var(--line); }
+.steps li span { padding-top: 6px; }
+.spec { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin: 0; border-block: 1px solid var(--line); }
+.spec div { padding: 12px 12px 12px 0; min-width: 0; }
+.spec div + div { padding-left: 12px; border-left: 1px solid var(--line); }
+.spec dt { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.spec dd { margin: 4px 0 0; font-size: 14.5px; font-weight: 500; overflow-wrap: anywhere; }
+.sheet { display: grid; align-content: start; gap: 16px; min-width: 0; }
+@media (max-width: 620px) { .spec { grid-template-columns: 1fr; } .spec div + div { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); } }
+.tool-list { display: grid; gap: 14px; }
+.tool-list h4 { margin: 0 0 6px; font-family: var(--mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); font-weight: 500; }
+.tool-list ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; font-size: 14.5px; }
+.tool-list li::marker { color: var(--teal); }
+.status { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); font-weight: 400; }
+.status.live { border-color: color-mix(in srgb, var(--green) 60%, transparent); color: var(--green); }
+.stack { font-family: var(--mono); font-size: 12px; color: var(--teal); border-top: 1px solid var(--line); padding-top: 12px; }
+@media (max-width: 900px) { .prod-panel { grid-template-columns: 1fr; } .tool-list { max-height: none; } }
+
+.backend { margin-top: 16px; display: grid; grid-template-columns: 1fr 1.2fr; gap: 24px; padding: 24px; border: 1px dashed var(--line); border-radius: var(--radius); }
+.backend h3 { font-family: var(--display); font-size: 28px; font-weight: 800; text-transform: uppercase; line-height: 1; }
+.backend p { color: var(--muted); margin-top: 10px; }
+.pipeline { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; align-content: center; }
+.pipeline div { border: 1px solid var(--line); border-radius: 10px; padding: 12px; background: var(--surface); min-width: 0; }
+.pipeline code { font-family: var(--mono); font-size: 12px; color: var(--gold); display: block; overflow-wrap: anywhere; }
+.pipeline span { font-size: 13px; color: var(--muted); }
+@media (max-width: 900px) { .backend, .pipeline { grid-template-columns: 1fr; } }
+
+/* ---------- toolkit ---------- */
+.capabilities { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 40px; }
+.cap { border-top: 2px solid var(--gold); padding-top: 16px; display: grid; gap: 10px; align-content: start; }
+.cap:nth-child(2) { border-color: var(--green); }
+.cap:nth-child(3) { border-color: var(--teal); }
+.cap h3 { font-size: 19px; font-weight: 600; }
+.cap p { color: var(--muted); font-size: 15px; }
+.cap ul { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
+.cap li { font-family: var(--mono); font-size: 12px; border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px; color: var(--fg); }
+@media (max-width: 900px) { .capabilities { grid-template-columns: 1fr; } }
+.tool-groups { display: grid; gap: 26px; }
+.tool-group { display: grid; grid-template-columns: 200px 1fr; gap: 20px; align-items: start; border-top: 1px solid var(--line); padding-top: 20px; }
+.tool-group h3 { font-family: var(--mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+.tools { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 12px; }
+.tool { display: grid; justify-items: center; gap: 8px; padding: 12px 6px 10px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); text-align: center; }
+.tool .plate { width: 52px; height: 52px; border-radius: 12px; background: #FFFFFF; border: 1px solid var(--line); display: grid; place-items: center; }
+.tool img { width: 34px; height: 34px; object-fit: contain; }
+.tool span { font-size: 12px; line-height: 1.25; color: var(--muted); }
+@media (max-width: 700px) { .tool-group { grid-template-columns: 1fr; } }
+
+/* ---------- about ---------- */
+.about { display: grid; grid-template-columns: 300px 1fr; gap: 48px; align-items: start; }
+.about-photo { border-radius: 18px; overflow: hidden; aspect-ratio: 4 / 5; background: var(--hero-bg); }
+.about-photo img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.about-card { margin-top: 14px; display: grid; gap: 4px; font-size: 14px; color: var(--muted); }
+.about-card b { color: var(--fg); font-weight: 600; }
+.about-body { display: grid; gap: 22px; min-width: 0; }
+.about-body h2 { font-family: var(--display); font-weight: 800; font-size: clamp(40px, 6vw, 72px); line-height: .92; text-transform: uppercase; }
+.about-body h2 em { font-style: normal; color: var(--gold); }
+.about-body p { color: var(--muted); max-width: 64ch; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border-block: 1px solid var(--line); }
+.stats div { padding: 18px 16px 16px 0; }
+.stats div + div { padding-left: 16px; border-left: 1px solid var(--line); }
+.stats b { display: block; font-family: var(--display); font-size: 44px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
+.stats small { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+@media (max-width: 900px) { .about { grid-template-columns: 1fr; } .about-photo { max-width: 320px; } }
+@media (max-width: 620px) { .stats { grid-template-columns: repeat(2, 1fr); } .stats div:nth-child(3) { padding-left: 0; border-left: 0; } .stats div:nth-child(n+3) { border-top: 1px solid var(--line); } }
+
+/* ---------- drill-log career strip ---------- */
+.log { display: grid; grid-template-columns: 92px 34px 1fr; column-gap: 18px; }
+.log-legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-bottom: 28px; font-family: var(--mono); font-size: 12px; color: var(--muted); }
+.log-legend i { display: inline-block; width: 14px; height: 14px; border-radius: 3px; vertical-align: -2px; margin-right: 6px; }
+.depth { font-family: var(--mono); font-size: 12px; color: var(--muted); text-align: right; padding-top: 18px; font-variant-numeric: tabular-nums; }
+.depth b { display: block; color: var(--fg); font-weight: 500; }
+.core { border-left: 1px solid var(--line); border-right: 1px solid var(--line); position: relative; }
+.core div { position: absolute; inset: 6px 4px; border-radius: 3px; }
+.interval { padding: 18px 0 30px; border-top: 1px dashed var(--line); min-width: 0; }
+.interval h3 { font-size: 19px; font-weight: 600; }
+.interval .where { font-family: var(--mono); font-size: 12px; color: var(--muted); margin-top: 4px; }
+.interval ul { margin: 12px 0 0; padding-left: 18px; color: var(--muted); display: grid; gap: 6px; max-width: 74ch; font-size: 15px; }
+.lith-ptk { background: repeating-linear-gradient(135deg, var(--gold) 0 7px, color-mix(in srgb, var(--gold) 55%, transparent) 7px 12px); }
+.lith-timah { background: repeating-linear-gradient(0deg, var(--teal) 0 6px, color-mix(in srgb, var(--teal) 45%, transparent) 6px 10px); }
+.lith-indometal { background: radial-gradient(circle at 3px 3px, var(--green) 2.2px, transparent 2.6px) 0 0 / 8px 8px, color-mix(in srgb, var(--green) 30%, transparent); }
+.lith-indexim { background: repeating-linear-gradient(90deg, #6B6F78 0 5px, color-mix(in srgb, #6B6F78 45%, transparent) 5px 9px); }
+.lith-edu { background: var(--surface-2); }
+@media (max-width: 620px) { .log { grid-template-columns: 64px 22px 1fr; column-gap: 12px; } }
+
+/* ---------- recognition ---------- */
+.recog { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.recog h3 { font-family: var(--mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); font-weight: 500; margin-bottom: 8px; }
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows li { display: grid; grid-template-columns: 56px 1fr; gap: 14px; padding-block: 14px; border-top: 1px solid var(--line); }
+.rows time { font-family: var(--mono); font-size: 13px; color: var(--gold); font-variant-numeric: tabular-nums; }
+.rows b { font-weight: 600; display: block; }
+.rows span { color: var(--muted); font-size: 14.5px; }
+@media (max-width: 900px) { .recog { grid-template-columns: 1fr; } }
+
+/* ---------- contact ---------- */
+.contact { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: start; }
+.contact h2 { font-family: var(--display); font-weight: 900; font-size: clamp(56px, 10vw, 128px); line-height: .86; text-transform: uppercase; }
+.contact h2 span { color: transparent; -webkit-text-stroke: 1.5px var(--fg); }
+.contact .lead { color: var(--muted); margin-top: 20px; max-width: 46ch; }
+.channels { display: grid; gap: 12px; }
+.channel { display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: center; padding: 16px 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); min-width: 0; }
+.channel small { font-family: var(--mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); display: block; }
+.channel .val { font-size: 16px; overflow-wrap: anywhere; user-select: all; }
+.copy { font-family: var(--mono); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; border: 1px solid var(--line); background: transparent; color: var(--fg); border-radius: 999px; padding: 7px 12px; cursor: pointer; white-space: nowrap; }
+.channel a.copy { text-decoration: none; }
+@media (max-width: 900px) { .contact { grid-template-columns: 1fr; } }
+footer { border-top: 1px solid var(--line); padding-block: 24px 36px; font-family: var(--mono); font-size: 12px; color: var(--muted); }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+</style>
+</head>
+<body>
+
+
+<header class="nav">
+  <div class="wrap">
+    <nav class="nav-pill" aria-label="Main">
+      <a class="brand" href="#top"><span class="brand-mark">ER</span><span>Ezza Ray</span></a>
+      <ul class="nav-links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#toolkit">Toolkit</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#log">Career log</a></li>
+        <li><a href="#recognition">Recognition</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch light or dark theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        </button>
+        <a class="btn btn-solid" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-name">
+    <h1 id="hero-name">Ezza Ray Raditya Prasetyo, Resource Development and Database Geologist</h1>
+    <div class="marquee" aria-hidden="true"><span>Ezza Ray Raditya</span><span>Ezza Ray Raditya</span></div>
+    <div class="wrap">
+      <div class="hero-stage">
+        <div class="portrait"><img src="assets/ezza-cutout.webp" alt="Portrait of Ezza Ray Raditya Prasetyo in a black suit"></div>
+        <div class="hero-side hero-left">
+          <span class="hero-kicker">Geologist</span>
+          <span class="hero-role">Resource Development &amp; Database</span>
+          <span class="hero-note">Drilling programs, QA/QC and clean geological data for gold and tin exploration.</span>
+        </div>
+        <div class="hero-side hero-right">
+          <span class="hero-kicker">Builder</span>
+          <span class="hero-role">Geoscience Software Developer</span>
+          <span class="hero-note">Creator of the Qexplorer suite, from field mapping to the head-office database.</span>
+        </div>
+      </div>
+      <div class="hero-meta">
+        <span><b>PT. Pelsart Tambang Kencana</b> · South Kalimantan</span>
+        <span>Gold · Tin · Coal</span>
+        <span><b>5 yrs</b> in exploration</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="section" id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Selected work</span>
+        <h2>Software built from the core shed up</h2>
+        <p>Qexplorer is a suite of offline tools I designed and built with AI-assisted development for exploration teams. Each product covers one step that used to live in spreadsheets, paper forms and manual renaming. Pick a product to read what it does and the tools inside it.</p>
+      </div>
+
+      <div class="suite-bar">
+        <img class="wordmark only-dark" src="assets/q/qexplorer-dark.png" alt="Qexplorer">
+        <img class="wordmark only-light" src="assets/q/qexplorer-light.png" alt="Qexplorer">
+        <div class="flow" aria-label="Data flow"><span>Q Field</span>→<span>QShed</span>→<span>Q Bank</span>→<span>QEDA Geo</span></div>
+        <div class="facts">
+          <div><b>6</b><small>Products</small></div>
+          <div><b>47</b><small>EDA tools</small></div>
+          <div><b>15+</b><small>Validation rules</small></div>
+        </div>
+      </div>
+
+      <div class="prod-tabs" role="tablist" aria-label="Qexplorer products" id="prod-tabs"></div>
+      <div class="prod-panel" id="prod-panel" role="tabpanel" aria-live="polite">
+        <div class="guide">
+          <div class="guide-head">
+            <img id="guide-logo" src="assets/q/qeda-geo-dark.png" alt="">
+            <div class="sheet-head"><h3 id="sheet-name">QEDA Geo</h3><span class="status live" id="sheet-status">v2.6.0</span></div>
+          </div>
+          <p class="guide-tag" id="sheet-tag"></p>
+          <p class="used-by" id="sheet-who"></p>
+          <div id="steps-box"><p class="label">How it works</p><ol class="steps" id="sheet-steps"></ol></div>
+          <dl class="spec" id="sheet-spec"></dl>
+        </div>
+        <div class="sheet">
+          <p class="label">Tools inside</p>
+          <div class="tool-list" id="sheet-tools"></div>
+          <div class="stack" id="sheet-stack"></div>
+        </div>
+      </div>
+
+      <div class="backend">
+        <div>
+          <span class="eyebrow">Back-end</span>
+          <h3 style="margin-top:10px">QexplorerDB on SQL Server</h3>
+          <p>A database designed so that a bad interval never reaches the final table. Holes with errors are held whole, the rest go through, and a resubmission never duplicates data because history is kept in temporal tables.</p>
+        </div>
+        <div class="pipeline" aria-label="Submission pipeline">
+          <div><code>stg.*</code><span>Staging: rows exactly as sent from site</span></div>
+          <div><code>usp_ValidateBatch</code><span>Mandatory, range, from–to overlap, gap and duplicate checks</span></div>
+          <div><code>usp_CommitBatch</code><span>Commit to geo.* with history and report views in legacy CSV format</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLKIT -->
+  <section class="section" id="toolkit" style="padding-top:24px">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">What I work with</span>
+        <h2>Toolkit</h2>
+      </div>
+      <div class="capabilities">
+        <div class="cap"><h3>Resource development drilling</h3>
+          <p>Programs up to about 50,000 m a year across 7–8 rigs, from target evaluation and drill design to rig allocation, sequencing and reconciliation.</p>
+          <ul><li>Intercept hit rate</li><li>Meterage conversion</li><li>Infill · scout · twin-hole</li></ul></div>
+        <div class="cap"><h3>Exploration database &amp; QA/QC</h3>
+          <p>Database structuring, historical migration and validation, with CRM, blank, duplicate and umpire checks that report bias and precision.</p>
+          <ul><li>Geobank</li><li>Chain of custody</li><li>BOD reporting</li></ul></div>
+        <div class="cap"><h3>Geoscience software</h3>
+          <p>Desktop and Android apps, SQL back-ends and automation, built with AI-assisted development and released with signed installers and security reviews.</p>
+          <ul><li>Offline-first</li><li>Ed25519 licensing</li><li>Vibe coding</li></ul></div>
+      </div>
+
+      <div class="tool-groups" id="tool-groups"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about" style="padding-top:24px">
+    <div class="wrap about">
+      <div>
+        <div class="about-photo"><img src="assets/ezza.jpg" alt="" loading="lazy"></div>
+        <div class="about-card">
+          <span><b>S.T. / B.Eng. Geological Engineering</b></span>
+          <span>University of Jenderal Soedirman · GPA 3.67 / 4.00 · 2022</span>
+          <span>Based in Indramayu, West Java · Working in South Kalimantan</span>
+        </div>
+      </div>
+      <div class="about-body">
+        <span class="eyebrow">About</span>
+        <h2>A geologist who <em>builds the tools</em> his team needs</h2>
+        <p>I am an exploration geologist with five years in tin and gold, now leading resource development drilling and the exploration database at PT. Pelsart Tambang Kencana. Most of my day is about one question: can we trust this data enough to drill on it?</p>
+        <p>That question is why I started writing software. What began as Python and Power Query automation for QA/QC grew into Qexplorer, a set of applications my team uses from mapping in the field to releasing final assays at head office.</p>
+        <div class="stats">
+          <div><b>5</b><small>Years in exploration</small></div>
+          <div><b>~50k</b><small>Metres per year planned</small></div>
+          <div><b>7–8</b><small>Rigs coordinated</small></div>
+          <div><b>4</b><small>Publications</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAREER LOG -->
+  <section class="section" id="log" style="padding-top:24px">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Career log</span>
+        <h2>Logged from surface down</h2>
+        <p>Read it like a drill log: the collar is today, and each interval goes further back in time. The pattern in the core column marks the employer.</p>
+      </div>
+      <div class="log-legend" aria-hidden="true">
+        <span><i class="lith-ptk"></i>PT. Pelsart Tambang Kencana</span>
+        <span><i class="lith-timah"></i>PT. Timah Tbk</span>
+        <span><i class="lith-indometal"></i>PT. Indometal Asia</span>
+        <span><i class="lith-indexim"></i>PT. Indexim Coalindo</span>
+      </div>
+      <div class="log">
+        <div class="depth"><b>Now</b>Dec 2024</div>
+        <div class="core"><div class="lith-ptk"></div></div>
+        <div class="interval"><h3>Resource Development and Database Geologist</h3>
+          <div class="where">PT. Pelsart Tambang Kencana · South Kalimantan · Gold</div>
+          <ul>
+            <li>Runs resource development drilling up to about 50,000 m a year across 7–8 rigs, with hit-rate, conversion and productivity metrics to steer the program.</li>
+            <li>Core logging and mineralisation interpretation; maintains mineralisation models in Micromine.</li>
+            <li>Owns the geological data workflow and QA/QC (CRM, blanks, duplicates, umpire, chain of custody), automated with Python, Power Query and Power BI.</li>
+            <li>Daily to board-level reporting on drilling, rig use, QA/QC and outstanding assays.</li>
+          </ul></div>
+
+        <div class="depth"><b>Dec 2024</b>Nov 2024</div>
+        <div class="core"><div class="lith-timah"></div></div>
+        <div class="interval"><h3>Database and Modelling Geologist, Assistant Manager</h3>
+          <div class="where">PT. Timah Tbk · Bangka Belitung · Tin</div>
+          <ul>
+            <li>Managed the main tin exploration database in Micromine Geobank.</li>
+            <li>Migrated historical exploration data from 2015 onward into Geobank.</li>
+          </ul></div>
+
+        <div class="depth"><b>Nov 2024</b>Apr 2023</div>
+        <div class="core"><div class="lith-timah"></div></div>
+        <div class="interval"><h3>Exploration Geologist, Assistant Manager</h3>
+          <div class="where">PT. Timah Tbk · Bangka Belitung · Tin</div>
+          <ul>
+            <li>Work plans and budgets (RKAP) with CAPEX/OPEX control, SOPs and monthly reporting.</li>
+            <li>Techno-economic evaluation of programs: B/C ratio, BERR and margin estimates.</li>
+            <li>Leapfrog Geo modelling of targets, structure, lithology, alteration and mineralisation; led mapping and core logging.</li>
+          </ul></div>
+
+        <div class="depth"><b>Mar 2023</b>Jul 2022</div>
+        <div class="core"><div class="lith-indometal"></div></div>
+        <div class="interval"><h3>Junior Exploration Geologist</h3>
+          <div class="where">PT. Indometal Asia (PT. Timah group) · Bangka Belitung</div>
+          <ul>
+            <li>Mapping, soil sampling and trenching to define drill targets; supervised rigs and core handling.</li>
+            <li>Detailed core logging with portable XRF and ASD/magnetic susceptibility; Geobank Mobile data capture.</li>
+          </ul></div>
+
+        <div class="depth"><b>Jan 2022</b>Nov 2021</div>
+        <div class="core"><div class="lith-indexim"></div></div>
+        <div class="interval"><h3>Geologist Intern</h3>
+          <div class="where">PT. Indexim Coalindo · East Kalimantan · Coal</div>
+          <ul>
+            <li>Stratigraphic correlation and coal seam modelling from borehole and surface data.</li>
+            <li>Chemostratigraphy and coal quality analysis using major and trace elements.</li>
+          </ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECOGNITION -->
+  <section class="section" id="recognition" style="padding-top:24px">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Recognition</span>
+        <h2>Papers, awards, certification</h2>
+      </div>
+      <div class="recog">
+        <div>
+          <h3>Publications</h3>
+          <ul class="rows">
+            <li><time>2025</time><div><b>Jurnal Tekmira JTMB</b><span>Trace elements in coal of the Manumbar Formation, PIT Y-2, Kutai Basin, East Kalimantan.</span></div></li>
+            <li><time>2024</time><div><b>53rd IAGI Annual Convention, Balikpapan</b><span>The hydrothermal footprint of the Penagan deposit: new vectors for Sn-sulfide tin exploration.</span></div></li>
+            <li><time>2023</time><div><b>Indonesian Journal of Economic Geology</b><span>Lithology and structure controls on greisen mineralisation in District X, Bangka Regency.</span></div></li>
+            <li><time>2022</time><div><b>Seminar Nasional Teknologi Kebumian dan Kelautan III</b><span>Andesite resource estimation with Schlumberger resistivity, Tanjungsari, Bogor.</span></div></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Awards</h3>
+          <ul class="rows">
+            <li><time>2025</time><div><b>Poster presenter</b><span>IAGI Annual Convention</span></div></li>
+            <li><time>2023</time><div><b>2nd runner-up, Student Research Poster</b><span>MGEI</span></div></li>
+            <li><time>2021</time><div><b>Most Outstanding Student</b><span>Engineering Faculty, University of Jenderal Soedirman</span></div></li>
+            <li><time>2021</time><div><b>1st winner, National Geology Smart Student</b><span>University of Hasanuddin</span></div></li>
+            <li><time>2021</time><div><b>Favourite winner, National Geosketch</b><span>IAGI</span></div></li>
+          </ul>
+          <h3 style="margin-top:28px">Certification</h3>
+          <ul class="rows">
+            <li><time>2025</time><div><b>First Line Operational Supervisor (POP)</b><span>BNSP · LSP-047-ID · valid Oct 2025 – Oct 2030</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact" style="padding-top:24px">
+    <div class="wrap contact">
+      <div>
+        <span class="eyebrow">Contact</span>
+        <h2 style="margin-top:14px">Let's work <span>together</span></h2>
+        <p class="lead">Open to resource development, exploration database and geoscience software roles, and to teams that want their drilling data cleaner.</p>
+      </div>
+      <div class="channels">
+        <div class="channel"><div><small>Email</small><span class="val" id="em1">rayradityazza@gmail.com</span></div><button class="copy" type="button" data-copy="em1">Copy</button></div>
+        <div class="channel"><div><small>Work email</small><span class="val" id="em2">ezza.prasetyo@ptkgold.co.id</span></div><button class="copy" type="button" data-copy="em2">Copy</button></div>
+        <div class="channel"><div><small>Phone / WhatsApp</small><span class="val" id="ph">+62 822 1916 3099</span></div><button class="copy" type="button" data-copy="ph">Copy</button></div>
+        <div class="channel"><div><small>LinkedIn</small><span class="val">linkedin.com/in/ezza-ray-raditya-prasetyo</span></div><a class="copy" href="https://www.linkedin.com/in/ezza-ray-raditya-prasetyo" target="_blank" rel="noopener">Open</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Ezza Ray Raditya Prasetyo</span><span>Qexplorer · Team Q</span></div>
+</footer>
+
+<script>
+(function () {
+  // Theme toggle: explicit choice wins over the system setting.
+  var root = document.documentElement;
+  try { var saved = localStorage.getItem('ezza-theme'); if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved); } catch (e) {}
+  document.getElementById('theme-toggle').addEventListener('click', function () {
+    var current = root.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+    var next = current === 'light' ? 'dark' : 'light';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('ezza-theme', next); } catch (e) {}
+  });
+
+  // Qexplorer product guides: what each product is, who uses it, how it works and the tools inside
+  var products = [
+    { id: 'q-field', name: 'Q Field', status: 'v0.6.3', live: true,
+      tag: 'Offline field mapping for geologists. One code base runs as Q Field Studio on the camp laptop and Q Field Mobile on Android.',
+      who: 'Field geologists and assistants on site, with the database geologist preparing maps on the camp laptop.',
+      steps: ['Prepare a map package on Studio from LiDAR DEM, UAV orthomosaic, GeoPDF or GeoTIFF.', 'Pair each phone over the camp Wi-Fi and pull maps, code lists and reference layers.', 'Map offline: points, soil, trench, clino readings, photos and GPS tracks.', 'Sync back to Studio and export straight to QILPHI logging templates or GIS formats.'],
+      spec: [['Platforms', 'Windows · Android'], ['Connection', 'Fully offline, local Wi-Fi sync'], ['Exports', 'CSV · KMZ · GPX · SHP · GeoJSON']],
+      groups: [
+        ['Maps & terrain', ['Offline map packages from GeoPDF, GeoTIFF, MBTiles and UAV orthomosaics', 'LiDAR DEM: multi-direction hillshade, 3D terrain, RL at cursor and GPS, 5 m contours with 25 m index', 'Locked reference layers from CSV, SHP, GPX, KML, GeoJSON and DXF']],
+        ['Structural & survey', ['Clino compass: phone back on the plane gives dip and RHR dip direction, 2-second averaging, auto-lock at ≤ 1.2° spread, magnetic declination', 'Lower-hemisphere Schmidt stereonet with earlier poles per rock unit', 'Manual trench survey from azimuth, slope distance and slope']],
+        ['Data & team', ['Forms built from QILPHI logging templates with the same code lists', 'CSV in exact template column order, KMZ with photos, GPX, SHP with .prj, GeoJSON', 'Roles for geologist, assistant and supervisor, with revocable per-device tokens']]],
+      stack: 'TypeScript · Vite · MapLibre GL · Electron · Capacitor 8 · SQLite' },
+    { id: 'qshed', name: 'QShed', status: 'v1.8.1', live: true,
+      tag: 'Core-shed photo processing. A folder of raw box photos goes in; cropped, correctly named and catalogued photos come out.',
+      who: 'Core shed technicians and logging geologists, one folder per drill hole.',
+      steps: ['Open the photo folder of one hole.', 'Analyse: each photo is cropped to the label board and tray, and the label is read offline.', 'Review only the photos flagged CEK; everything else is already in order.', 'Export renamed photos with EOH and box count on the image, plus an Excel catalogue for the server.'],
+      spec: [['Platform', 'Windows'], ['OCR', 'Offline, no internet'], ['Output', 'HOLEID_FROM-TO_Box XX.JPG + Excel']],
+      groups: [
+        ['Image & OCR', ['Finds the label board and core tray in every photo and crops to both', 'Re-reads FROM, TO and BOX at full resolution and five scales', 'Fixes wrong EXIF rotation from the board direction; straighten and white balance from the board']],
+        ['Sequencing logic', ['Orders boxes from two clues: plausible From–To pairs and box numbers read with the total', 'Theil-Sen fit of box number against depth fills gaps and replaces untrusted readings', 'Flags doubtful intervals as CEK for review instead of guessing']],
+        ['Output', ['EOH and total box written on the image', 'Excel catalogue with relative links that keep working after copying to the server', 'Trench photo cards: Site ID, From–To and Sample ID read from handwriting']]],
+      stack: 'Python 3.13 · PySide6 · OpenCV · RapidOCR (ONNX) · openpyxl · PyInstaller' },
+    { id: 'qeda-geo', name: 'QEDA Geo', status: 'v2.6.0', live: true,
+      tag: 'Exploratory data analysis for exploration data. Drill holes, soils, rock chips and structures in one workspace, with 47 tools.',
+      who: 'Exploration and resource geologists who need to read the data before they model or drill it.',
+      steps: ['Load data from Q Bank, SQL Server, Access, Excel or CSV; columns are recognised automatically.', 'Build a drillhole database: collar, survey and interval tables with minimum-curvature desurvey.', 'Explore with statistics, classification diagrams, structural tools and machine learning; every chart is linked.', 'Generate a Word EDA report for the chosen deposit model, or export any chart and selection.'],
+      spec: [['Platforms', 'Windows · offline web edition'], ['Tools', '47 across 8 tabs'], ['Data source', 'Read-only, never edits the database']],
+      groups: [
+        ['Drill holes', ['Drillhole database in the Micromine style, recomputed when collar or survey changes', 'Core orientation α/β converted to dip and dip direction (bottom-of-hole method)', 'Strip logs, sections, intercepts and 3D']],
+        ['Geochemistry & classification', ['Correlation, probability and Q-Q plots, scatter matrix, parallel coordinates, PCA biplot', 'TAS, magma, granitoid, tectonic, regolith and geomet diagrams', 'Deposit-specific: orogenic gold, IRGS and listvenite']],
+        ['Structure', ['Kamb-contoured stereonets, rose diagrams, structural sets by spherical k-means', 'Grade by structure, orientation vs grade, Fry analysis, distance to structure']],
+        ['Discover', ['EDA report for 15 deposit models, geology matrix, vectoring, isocon', 'Machine learning: PCA, UMAP / t-SNE, clustering, SOM, isolation forest, CART, random forest']]],
+      stack: 'Electron · HTML/JavaScript · AlaSQL' },
+    { id: 'q-bank', name: 'Q Bank', status: 'v1.0', live: true,
+      tag: 'Head-office exploration database that replaces Geobank. Every submission is validated and every assay can be traced to its lab job.',
+      who: 'Database geologists and releasers at head office, with site teams sending their QILPHI exports.',
+      steps: ['Site sends its QILPHI export; Q Bank checks it on arrival against the validation rules.', 'Holes with errors are held whole and reported; clean holes wait for review.', 'A releaser chooses the version and releases it to the final tables, with the decision recorded.', 'Lab results are matched to dispatches, QC is charted and the best assay is selected.'],
+      spec: [['Database', 'SQL Server'], ['Checks', '15+ validation rules'], ['Access', 'Windows accounts and roles']],
+      groups: [
+        ['Submissions', ['Imports Detail Log, Geotech, Trench, Point and Soil exports', 'Staging, validation, version choice and release with an audit trail', 'A resubmission never duplicates data; history is kept']],
+        ['Sample tracker & lab', ['Dispatch → lab job number → turnaround → re-assay rules → sample returned', 'Lab import from XLSX, CSV and SIF with a per-lab method dictionary (DL, upper limit, qualifiers)', 'Best-result selection across re-assays']],
+        ['QA/QC', ['CRM control charts with Shewhart rules: > 3SD fail, 2–3SD warning, two consecutive > 2SD on one side', 'Blanks at 5× / 10× DL; duplicates by HARD, CV_AVR and RMA', 'QA/QC summary by dispatch, lab job, block or period']],
+        ['Access & output', ['Roles: user, releaser, admin', 'Saved queries, query builder and macros; legacy head-office CSV export']]],
+      stack: 'Python · SQL Server (T-SQL, stored procedures, temporal tables) · HTML/JavaScript' },
+    { id: 'q-mine', name: 'Q Mine', status: 'In design', live: false,
+      tag: 'Mine planning and operations on the same data model as the exploration tools, so grade control starts from released Q Bank data.',
+      who: 'Mine geologists and planners.', steps: [],
+      spec: [['Status', 'In design'], ['Data', 'Released Q Bank data'], ['Shared', 'Codes, coordinates, users']],
+      groups: [['Planned', ['Uses released drill and assay data from Q Bank', 'Shares codes, coordinates and users with the rest of Qexplorer']]], stack: '' },
+    { id: 'q-spectral', name: 'Q Spectral', status: 'In design', live: false,
+      tag: 'Spectral data analysis for alteration mapping, with results going straight into QEDA Geo next to the geochemistry.',
+      who: 'Exploration geologists working on alteration and vectoring.', steps: [],
+      spec: [['Status', 'In design'], ['Input', 'Spectral readings'], ['Output', 'Columns in QEDA Geo']],
+      groups: [['Planned', ['Spectral readings joined to drill intervals and surface samples', 'Alteration results available as columns in QEDA Geo']]], stack: '' }
+  ];
+  var isLight = function () { var t = root.getAttribute('data-theme'); return t ? t === 'light' : matchMedia('(prefers-color-scheme: light)').matches; };
+  var tabsHost = document.getElementById('prod-tabs');
+  var current = 2;
+  function logoSrc(p) { return 'assets/q/' + p.id + (isLight() ? '-light' : '-dark') + '.png'; }
+  function render(idx) {
+    current = idx; var p = products[idx];
+    tabsHost.querySelectorAll('.prod-tab').forEach(function (t, k) { t.setAttribute('aria-selected', k === idx ? 'true' : 'false'); t.tabIndex = k === idx ? 0 : -1; t.querySelector('img').src = logoSrc(products[k]); });
+    document.getElementById('guide-logo').src = logoSrc(p);
+    document.getElementById('sheet-name').textContent = p.name;
+    var st = document.getElementById('sheet-status'); st.textContent = p.status; st.className = 'status' + (p.live ? ' live' : '');
+    document.getElementById('sheet-tag').textContent = p.tag;
+    var who = document.getElementById('sheet-who'); who.textContent = ''; var b = document.createElement('b'); b.textContent = 'Used by: '; who.appendChild(b); who.appendChild(document.createTextNode(p.who));
+    var ol = document.getElementById('sheet-steps'); ol.textContent = '';
+    p.steps.forEach(function (s) { var li = document.createElement('li'); var sp = document.createElement('span'); sp.textContent = s; li.appendChild(sp); ol.appendChild(li); });
+    document.getElementById('steps-box').hidden = !p.steps.length;
+    var dl = document.getElementById('sheet-spec'); dl.textContent = '';
+    p.spec.forEach(function (s) { var d = document.createElement('div'); var dt = document.createElement('dt'); dt.textContent = s[0]; var dd = document.createElement('dd'); dd.textContent = s[1]; d.appendChild(dt); d.appendChild(dd); dl.appendChild(d); });
+    var list = document.getElementById('sheet-tools'); list.textContent = '';
+    p.groups.forEach(function (g) {
+      var box = document.createElement('div'); var h = document.createElement('h4'); h.textContent = g[0]; box.appendChild(h);
+      var ul = document.createElement('ul'); g[1].forEach(function (t) { var li = document.createElement('li'); li.textContent = t; ul.appendChild(li); });
+      box.appendChild(ul); list.appendChild(box);
+    });
+    var stack = document.getElementById('sheet-stack'); stack.textContent = p.stack; stack.hidden = !p.stack;
+  }
+  products.forEach(function (p, k) {
+    var t = document.createElement('button'); t.type = 'button'; t.className = 'prod-tab'; t.setAttribute('role', 'tab'); t.id = 'tab-' + p.id;
+    var im = document.createElement('img'); im.alt = ''; t.appendChild(im);
+    var d = document.createElement('span'); var b = document.createElement('b'); b.textContent = p.name; var s = document.createElement('small'); s.textContent = p.status;
+    d.appendChild(b); d.appendChild(s); t.appendChild(d);
+    t.addEventListener('click', function () { render(k); });
+    t.addEventListener('keydown', function (e) {
+      var n = e.key === 'ArrowRight' ? (k + 1) % products.length : e.key === 'ArrowLeft' ? (k + products.length - 1) % products.length : -1;
+      if (n >= 0) { e.preventDefault(); render(n); tabsHost.children[n].focus(); }
+    });
+    tabsHost.appendChild(t);
+  });
+  render(current);
+  document.getElementById('theme-toggle').addEventListener('click', function () { render(current); });
+  matchMedia('(prefers-color-scheme: light)').addEventListener('change', function () { render(current); });
+
+  // Toolkit groups, same order as the CV
+  var groups = [
+    ['Geological software', [['arcgis-pro','ArcGIS Pro'],['micromine','Micromine'],['leapfrog-geo','Leapfrog Geo'],['geobank-field-teams','Geobank & Field Teams'],['iogas','ioGAS'],['win-tensor','Win-Tensor']]],
+    ['Data, analytics & database', [['excel-vba','Excel & VBA'],['power-query','Power Query'],['power-bi','Power BI'],['python','Python'],['sql-server','SQL Server'],['sqlite','SQLite'],['access','Access']]],
+    ['Web & app development', [['html5','HTML5'],['css3','CSS3'],['javascript','JavaScript'],['typescript','TypeScript'],['node-js','Node.js'],['electron','Electron'],['vite','Vite'],['capacitor','Capacitor'],['android','Android'],['pyside6-qt','PySide6 / Qt'],['maplibre','MapLibre']]],
+    ['AI-assisted development & tools', [['claude-code','Claude Code'],['git','Git'],['github','GitHub'],['vs-code','VS Code'],['powershell','PowerShell']]]
+  ];
+  var host = document.getElementById('tool-groups');
+  groups.forEach(function (g) {
+    var row = document.createElement('div'); row.className = 'tool-group';
+    var h = document.createElement('h3'); h.textContent = g[0]; row.appendChild(h);
+    var grid = document.createElement('div'); grid.className = 'tools';
+    g[1].forEach(function (t) {
+      var d = document.createElement('div'); d.className = 'tool';
+      var img = document.createElement('img'); img.src = 'assets/tools/' + t[0] + '.png'; img.alt = ''; img.loading = 'lazy'; var plate = document.createElement('span'); plate.className = 'plate'; plate.appendChild(img);
+      var s = document.createElement('span'); s.textContent = t[1];
+      d.appendChild(plate); d.appendChild(s); grid.appendChild(d);
+    });
+    row.appendChild(grid); host.appendChild(row);
+  });
+
+  // Copy buttons
+  document.querySelectorAll('button.copy').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var el = document.getElementById(b.dataset.copy); var text = el.textContent;
+      var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1600); };
+      var select = function () { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Selected'; setTimeout(function () { b.textContent = 'Copy'; }, 1600); };
+      try { navigator.clipboard.writeText(text).then(done, select); } catch (e) { select(); }
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
